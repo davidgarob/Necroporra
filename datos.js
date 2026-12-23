@@ -244,12 +244,13 @@ const PORRAS = {
   2026: {
     cerrado: false, // poner true cuando acabe el año
     curiosidades: [
-    "Record de más personas únicas acertadas (6).",
-    "Record de aciertos de David (3).",
+    "Record de más personas únicas acertadas (7).",
+    "Record de aciertos de David (4).",
+    "Record de aciertos en un año (4).",
     "Más tiempo entre victorias (David, 4 años).",
-    "Record de persona más repetida (Eastwood, 5 veces).",
+    "Record de persona más repetida por un jugador (Eastwood, Alberto, 5 veces).",
   ],
-    muertos: ["sam_neill", "robert_duvall", "marie_rose_tessier", "antonio_tejero", "yayoi_kusama", "juan_tamariz"],
+    muertos: ["sam_neill", "robert_duvall", "marie_rose_tessier", "antonio_tejero", "yayoi_kusama", "juan_tamariz", "clint_eastwood"],
     jugadores: {
       "DAVID":   ["sam_neill", "robert_duvall", "clint_eastwood", "dick_van_dyke", "canita_brava", "buzz_aldrin", "george_soros", "simon_perez", "yoko_ono", "marie_rose_tessier"],
       "DIEGO":   ["sabina", "simon_perez", "dandy_barcelona", "eduardo_casanova", "michael_j_fox", "el_puma", "bruce_willis", "unzue", "flossie", "jordi_hurtado"],
