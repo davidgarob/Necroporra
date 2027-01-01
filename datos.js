@@ -145,7 +145,7 @@ const FAMOSOS = {
   eduardo_casanova:       { nombre: "Eduardo Casanova", nac: 1991 },
   michael_j_fox:          { nombre: "Michael J. Fox", nac: 1961 },
   el_puma:                { nombre: "El Puma", nac: 1943},
-  flossie:                { nombre: "Flossie", nac: 1995},
+  flossie:                { nombre: "Flossie", nac: 1882},
   antonio_tejero:         { nombre: "Antonio Tejero", nac: 1932 },
   juan_tamariz:           { nombre: "Juan Tamariz", nac: 1942 },
   yayoi_kusama:           { nombre: "Yayoi Kusama", nac: 1929 },
