@@ -277,7 +277,7 @@ const PORRAS = {
   ],
     muertos: [],
     jugadores: {
-      "DAVID":   ["mick_jagger", "jack_nicholson", "leon_xiv", "dick_van_dyke", "canita_brava", "christopher_lloyd", "george_soros", "ian_mckellen", "yoko_ono", "morfan_freeman"],
+      "DAVID":   ["mick_jagger", "jack_nicholson", "leon_xiv", "dick_van_dyke", "canita_brava", "christopher_lloyd", "george_soros", "ian_mckellen", "yoko_ono", "morgan_freeman"],
       "DIEGO":   ["dick_van_dyke", "jordi_pujol", "buzz_aldrin", "raul_castro", "bernie_eccleston", "unzue", "juan_carlos_i", "john_williams", "willie_nelson", "chomsky"],
       "RUBÉN":   ["ben_sasse", "daniel_ortega", "raphael", "willie_nelson", "william_shatner", "raul_castro", "jordi_pujol", "buzz_aldrin", "chomsky", "teresa_fernandez"],
       "ALBERTO": ["dick_van_dyke", "joan_pradells", "jordi_pujol", "buzz_aldrin", "amaia_montero", "julio_iglesias", "biden", "juan_carlos_i", "willie_nelson", "ian_mckellen"],
