@@ -154,6 +154,13 @@ const FAMOSOS = {
   rowan_atkinson:         { nombre: "Rowan Atkinson", nac: 1955 },
   jordi_sabate:           { nombre: "Jordi Sabaté i Pons", nac: 1984},
   ian_mckellen:           { nombre: "Ian McKellen", nac: 1939 },
+  
+  // ---- 2027 ----
+  ben_sasse:              { nombre: "Ben Sasse", nac: 1972 },
+  daniel_ortega:          { nombre: "Daniel Oetega", nac: 1945 },
+  william_shatner:        { nombre: "William Shatner", nac: 1931 },
+  teresa_fernandez:       { nombre: "Teresa Fernandez", nac: 1913 },
+  mick_jagger:            { nombre: "Mick Jagger", nac: 1943 },
 };
 
 const PORRAS = {
