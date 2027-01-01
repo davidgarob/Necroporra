@@ -259,6 +259,7 @@ const PORRAS = {
     "Record de aciertos en un año (4).",
     "Más tiempo entre victorias (David, 4 años).",
     "Record de persona más repetida por un jugador (Eastwood, Alberto, 5 veces).",
+    "Primera cuchara de madera de Diego.",
   ],
     muertos: ["sam_neill", "robert_duvall", "marie_rose_tessier", "antonio_tejero", "yayoi_kusama", "juan_tamariz", "clint_eastwood"],
     jugadores: {
@@ -277,10 +278,10 @@ const PORRAS = {
     "Más tiempo entre victorias (David, 4 años).",
     "Record de persona más repetida por un jugador (Eastwood, Alberto, 5 veces).",
   ],
-    muertos: ["sam_neill", "robert_duvall", "marie_rose_tessier", "antonio_tejero", "yayoi_kusama", "juan_tamariz", "clint_eastwood"],
+    muertos: [],
     jugadores: {
-      "DAVID":   ["sam_neill", "robert_duvall", "clint_eastwood", "dick_van_dyke", "canita_brava", "buzz_aldrin", "george_soros", "simon_perez", "yoko_ono", "marie_rose_tessier"],
-      "DIEGO":   ["sabina", "simon_perez", "dandy_barcelona", "eduardo_casanova", "michael_j_fox", "el_puma", "bruce_willis", "unzue", "flossie", "jordi_hurtado"],
+      "DAVID":   ["mick_jagger", "jack_nicholson", "leon_xiv", "dick_van_dyke", "canita_brava", "christopher_lloyd", "george_soros", "ian_mckellen", "yoko_ono", "morfan_freeman"],
+      "DIEGO":   ["dick_van_dyke", "jordi_pujol", "buzz_aldrin", "raul_castro", "bernie_eccleston", "unzue", "juan_carlos_i", "john_williams", "willie_nelson", "chomsky"],
       "RUBÉN":   ["simon_perez", "antonio_tejero", "juan_tamariz", "yayoi_kusama", "javier_cansado", "yoko_ono", "ruy_de_carvalho", "dick_van_dyke", "jose_luis_gil", "rowan_atkinson"],
       "ALBERTO": ["dick_van_dyke", "clint_eastwood", "jordi_pujol", "buzz_aldrin", "jordi_sabate", "julio_iglesias", "biden", "juan_carlos_i", "willie_nelson", "ian_mckellen"],
     },
