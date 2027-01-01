@@ -160,7 +160,10 @@ const FAMOSOS = {
   daniel_ortega:          { nombre: "Daniel Oetega", nac: 1945 },
   william_shatner:        { nombre: "William Shatner", nac: 1931 },
   teresa_fernandez:       { nombre: "Teresa Fernandez", nac: 1913 },
-  mick_jagger:            { nombre: "Mick Jagger", nac: 1943 },
+  leon_xiv:               { nombre: "Leon XIV", nac: 1955 },
+  christopher_lloyd:      { nombre: "Christopher Lloyd", nac: 1938 },
+  bernie_eccleston:       { nombre: "Bernie Eccleston", nac: 1930 },
+  john_williams:          { nombre: "John Williams", nac: 1932 },
 };
 
 const PORRAS = {
@@ -249,6 +252,23 @@ const PORRAS = {
     },
   },
   2026: {
+    cerrado: true,
+    curiosidades: [
+    "Record de más personas únicas acertadas (7).",
+    "Record de aciertos de David (4).",
+    "Record de aciertos en un año (4).",
+    "Más tiempo entre victorias (David, 4 años).",
+    "Record de persona más repetida por un jugador (Eastwood, Alberto, 5 veces).",
+  ],
+    muertos: ["sam_neill", "robert_duvall", "marie_rose_tessier", "antonio_tejero", "yayoi_kusama", "juan_tamariz", "clint_eastwood"],
+    jugadores: {
+      "DAVID":   ["sam_neill", "robert_duvall", "clint_eastwood", "dick_van_dyke", "canita_brava", "buzz_aldrin", "george_soros", "simon_perez", "yoko_ono", "marie_rose_tessier"],
+      "DIEGO":   ["sabina", "simon_perez", "dandy_barcelona", "eduardo_casanova", "michael_j_fox", "el_puma", "bruce_willis", "unzue", "flossie", "jordi_hurtado"],
+      "RUBÉN":   ["simon_perez", "antonio_tejero", "juan_tamariz", "yayoi_kusama", "javier_cansado", "yoko_ono", "ruy_de_carvalho", "dick_van_dyke", "jose_luis_gil", "rowan_atkinson"],
+      "ALBERTO": ["dick_van_dyke", "clint_eastwood", "jordi_pujol", "buzz_aldrin", "jordi_sabate", "julio_iglesias", "biden", "juan_carlos_i", "willie_nelson", "ian_mckellen"],
+    },
+  },
+  2027: {
     cerrado: false, // poner true cuando acabe el año
     curiosidades: [
     "Record de más personas únicas acertadas (7).",
