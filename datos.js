@@ -279,7 +279,7 @@ const PORRAS = {
     "Yoko Ono (David) y Juan Carlos I (Alberto) igualan a Clint Eastwood (Alberto) como las perosnas mas repetidas por un jugador (5 veces)",
     "Juan Carlos I es la persona mas elegida (13 veces)",
     "Buzz Aldrin y Willie Nelson entran al club de personas elegidas por todos en algún momento",
-    "Promedio de edad mas alto de la historia (Diego,)",
+    "Promedio de edad mas alto de la historia (Diego,92'6)",
   ],
     muertos: [],
     jugadores: {
