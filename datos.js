@@ -272,18 +272,15 @@ const PORRAS = {
   2027: {
     cerrado: false, // poner true cuando acabe el año
     curiosidades: [
-    "Record de más personas únicas acertadas (7).",
-    "Record de aciertos de David (4).",
-    "Record de aciertos en un año (4).",
-    "Más tiempo entre victorias (David, 4 años).",
-    "Record de persona más repetida por un jugador (Eastwood, Alberto, 5 veces).",
+    "Año con menos personas nuevas (8).",
+    "Año con menos cambios en una porra entre años (2, Alberto).",
   ],
     muertos: [],
     jugadores: {
       "DAVID":   ["mick_jagger", "jack_nicholson", "leon_xiv", "dick_van_dyke", "canita_brava", "christopher_lloyd", "george_soros", "ian_mckellen", "yoko_ono", "morfan_freeman"],
       "DIEGO":   ["dick_van_dyke", "jordi_pujol", "buzz_aldrin", "raul_castro", "bernie_eccleston", "unzue", "juan_carlos_i", "john_williams", "willie_nelson", "chomsky"],
-      "RUBÉN":   ["simon_perez", "antonio_tejero", "juan_tamariz", "yayoi_kusama", "javier_cansado", "yoko_ono", "ruy_de_carvalho", "dick_van_dyke", "jose_luis_gil", "rowan_atkinson"],
-      "ALBERTO": ["dick_van_dyke", "clint_eastwood", "jordi_pujol", "buzz_aldrin", "jordi_sabate", "julio_iglesias", "biden", "juan_carlos_i", "willie_nelson", "ian_mckellen"],
+      "RUBÉN":   ["ben_sasse", "daniel_ortega", "raphael", "willie_nelson", "william_shatner", "raul_castro", "jordi_pujol", "buzz_aldrin", "chomsky", "teresa_fernandez"],
+      "ALBERTO": ["dick_van_dyke", "joan_pradells", "jordi_pujol", "buzz_aldrin", "amaia_montero", "julio_iglesias", "biden", "juan_carlos_i", "willie_nelson", "ian_mckellen"],
     },
   },
 };
